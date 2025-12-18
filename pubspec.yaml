@@ -1,0 +1,40 @@
+name: tomato
+description: "A professional Tomato Disease Detection app using AI."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ✅ Default Icons
+  cupertino_icons: ^1.0.8
+
+  # ✅ Camera & Gallery Access
+  # We use this specific version because it is very stable with TFLite
+  image_picker: ^0.8.9
+
+  # ✅ The AI Model Runner
+  flutter_tflite: ^1.0.1
+
+  # ✅ Professional UI Bars (For the green confidence bar)
+  percent_indicator: ^4.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # ✅ ASSET REGISTRATION
+  # This tells the app where to find your AI brain.
+  # Make sure these files exist in your 'assets' folder!
+  assets:
+    - assets/labels.txt
+    - assets/tomato_disease_model.tflite
